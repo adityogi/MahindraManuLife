@@ -20,7 +20,17 @@ Reads `MonthlyPortfolioDisclosure_Jan2026.xlsx` and creates `portfolio.db` with:
 - Each worksheet = one fund (e.g., "liquid fund", "elss tax saver")
 - Extracts: instrument name, industry, % to net assets
 
-### 2. Query & Analyze
+### 2. Web Interface
+
+```bash
+python3 app.py
+```
+
+Open http://127.0.0.1:5000 to:
+- View all funds
+- Compare overlap between any 2 funds
+
+### 3. Query & Analyze (Python)
 
 ```python
 from query_portfolio import *
